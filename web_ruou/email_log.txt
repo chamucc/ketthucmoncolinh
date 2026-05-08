@@ -1,0 +1,16 @@
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 1, Tổng tiền: 2.030.000 ₫
+To: vinh | Message: Đơn hàng #1 của bạn đã được cập nhật thành: mới
+To: vinh | Message: Đơn hàng #1 của bạn đã được cập nhật thành: đang giao
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 2, Tổng tiền: 14.030.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 3, Tổng tiền: 14.030.000 ₫
+To: vinh | Message: Đơn hàng #3 của bạn đã được cập nhật thành: đã giao
+To: vinh | Message: Đơn hàng #2 của bạn đã được cập nhật thành: mới
+To: vinh | Message: Đơn hàng #1 của bạn đã được cập nhật thành: đang giao
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 4, Tổng tiền: 3.530.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 5, Tổng tiền: 14.030.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 6, Tổng tiền: 14.030.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 7, Tổng tiền: 2.030.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 8, Tổng tiền: 2.030.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 9, Tổng tiền: 14.030.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 10, Tổng tiền: 1.200.000.000.000.000.000 ₫
+To: vinh | Message: Cảm ơn bạn đã đặt hàng. Mã đơn hàng: 11, Tổng tiền: 2.030.000 ₫
